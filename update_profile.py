@@ -6,6 +6,7 @@ To change the picture, replace ascii-art.txt (any plain-text art, ~64 cols x 38 
 import datetime
 import json
 import os
+import re
 import urllib.request
 from html import escape
 
@@ -50,19 +51,34 @@ def get(url):
         return json.load(r)
 
 
+def parse_contributions(html):
+    m = re.search(r"([\d,]+)\s+contributions?\s+in the last year", html)
+    if not m:
+        raise ValueError("contribution count not found on GitHub calendar page")
+    return int(m.group(1).replace(",", ""))
+
+
+def fetch_contributions():
+    # shortcut: scrapes the public calendar HTML (same number visitors see, no personal token); switch to GraphQL if GitHub changes the markup.
+    req = urllib.request.Request(f"https://github.com/users/{USER}/contributions", headers={"User-Agent": "profile-card-updater"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return parse_contributions(r.read().decode())
+
+
 def fetch_stats():
     # No fallback numbers on purpose: if the API fails the job fails and the old SVGs stay.
     user = get(f"https://api.github.com/users/{USER}")
-    stars, page = 0, 1
+    stars, own, page = 0, 0, 1
     while True:
         repos = get(f"https://api.github.com/users/{USER}/repos?per_page=100&page={page}")
-        stars += sum(r["stargazers_count"] for r in repos if not r["fork"])
+        mine = [r for r in repos if not r["fork"]]
+        own += len(mine)
+        stars += sum(r["stargazers_count"] for r in mine)
         if len(repos) < 100:
             break
         page += 1
-    commits = get(f"https://api.github.com/search/commits?q=author:{USER}")["total_count"]  # public commits only
     created = datetime.date.fromisoformat(user["created_at"][:10])
-    return dict(created=created, repos=user["public_repos"], followers=user["followers"], stars=stars, commits=commits)
+    return dict(created=created, repos=own, followers=user["followers"], stars=stars, contributions=fetch_contributions())
 
 
 def add_months(d, n):
@@ -100,7 +116,7 @@ def render(art, stats, colors, today):
             lines.append(kv(key, value if value is not None else uptime(stats["created"], today)))
     half = (WIDTH - 3) // 2  # " | " separator takes 3 chars
     lines.append(kv("Repos", stats["repos"], half) + " | " + kv("Stars", stats["stars"], half))
-    lines.append(kv("Commits", f"{stats['commits']:,}", half) + " | " + kv("Followers", stats["followers"], half))
+    lines.append(kv("Contribs (1y)", f"{stats['contributions']:,}", half) + " | " + kv("Followers", stats["followers"], half))
 
     art_lh, info_lh, pad = 14, 21.5, 30
     height = round(max(len(art) * art_lh, len(lines) * info_lh) + pad * 2)
@@ -141,4 +157,5 @@ if __name__ == "__main__":
     assert uptime(datetime.date(2023, 7, 31), datetime.date(2024, 3, 1)) == "7 months, 1 day"
     assert uptime(datetime.date(2024, 1, 31), datetime.date(2024, 12, 31)) == "11 months"
     assert uptime(datetime.date(2026, 12, 1), datetime.date(2026, 12, 1)) == "0 days"
+    assert parse_contributions("<h2>\n 1,293\n contributions\n in the last year</h2>") == 1293
     main()
