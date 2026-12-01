@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'Courier New',monospace" width="985" height="592" font-size="14px">
+<style>
+.key {fill: #953800;} .value {fill: #0a3069;} .dots {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985" height="592" fill="#f6f8fa" rx="15"/>
+<text fill="#24292f" font-size="10.5px" xml:space="preserve">
+<tspan x="30" y="40">++++====================-----------------------------:-:::::::::</tspan>
+<tspan x="30" y="54">+++++++++===================------------------------------::::::</tspan>
+<tspan x="30" y="68">+++++++++++++==================--------------------------------:</tspan>
+<tspan x="30" y="82">*+++++++++++++++++==================----------------------------</tspan>
+<tspan x="30" y="96">******++++++++++++++++=================-------------------------</tspan>
+<tspan x="30" y="110">***********+++++++++++++++=================---------------------</tspan>
+<tspan x="30" y="124">***************+++++++++++++++=================-----------------</tspan>
+<tspan x="30" y="138">********************++++++++++++++================--------------</tspan>
+<tspan x="30" y="152">#####*******************++++++++++++++================----------</tspan>
+<tspan x="30" y="166">##########******************+++++++++++++=================------</tspan>
+<tspan x="30" y="180">###############*****************++++++++++++++===============---</tspan>
+<tspan x="30" y="194">####################*****************++++++++++++===============</tspan>
+<tspan x="30" y="208">%########################***************++++++++++++============</tspan>
+<tspan x="30" y="222">%%%%%%%######################***************++++++++++++========</tspan>
+<tspan x="30" y="236">%%%%%%%%%%%%%####################**************++++++++++++=====</tspan>
+<tspan x="30" y="250">%%%%%%%%%%%%%%%%%%###################*************++++++++++++==</tspan>
+<tspan x="30" y="264">%%%%%%%%%%%%%%%%%%%%%%%%#################*************++++++++++</tspan>
+<tspan x="30" y="278">%%%%%%%%%%%%%%%%%%%%%%%%%%%%#################************+++++++</tspan>
+<tspan x="30" y="292">%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###############***********+++++</tspan>
+<tspan x="30" y="306">%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%##############**********+=--</tspan>
+<tspan x="30" y="320">@@@@@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%##############*****+=-::::</tspan>
+<tspan x="30" y="334">@@@@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###############**=-:::::::</tspan>
+<tspan x="30" y="348">%%%%%%%%%%%%%%%%#*#%###%%%%%%%%%##################*+=-::::::::::</tspan>
+<tspan x="30" y="362">###############*-----:--=*######*+************++=--:::::::::::::</tspan>
+<tspan x="30" y="376">***************+-:::::::.-+++++++=========----::::::::::::::...:</tspan>
+<tspan x="30" y="390">+++++++++++++=-:::::.::.:-======---------:::::::::::::::::::....</tspan>
+<tspan x="30" y="404">++++++++====-::::......:---------::::::::::::::::::::::.........</tspan>
+<tspan x="30" y="418">=======-----:........:-==-::::::::::::::..:::::::............</tspan>
+<tspan x="30" y="432">-----------:.........:==-::::::::::::::.................</tspan>
+<tspan x="30" y="446">----------:-.........:-:::::::::::...............</tspan>
+<tspan x="30" y="460">------::::............:::::............  .</tspan>
+<tspan x="30" y="474">:::::::::...........-:..............</tspan>
+<tspan x="30" y="488">:::::::::.......... :-:.........</tspan>
+<tspan x="30" y="502">:::::::::........... .--:.....</tspan>
+<tspan x="30" y="516">::::::.......... ..    =+:....   .</tspan>
+<tspan x="30" y="530">:::::......... . ..    :#=...</tspan>
+<tspan x="30" y="544">:::............  ..   ..*+.</tspan>
+<tspan x="30" y="558">:::............. ..   ..+*.  .</tspan>
+</text>
+<text fill="#24292f" xml:space="preserve">
+<tspan x="445" y="44.0">ronaltama@github <tspan class="dots">-------------------------------------------</tspan></tspan>
+<tspan x="445" y="65.5"><tspan class="dots">. </tspan><tspan class="key">OS</tspan>:<tspan class="dots"> ........................... </tspan><tspan class="value">Linux (CachyOS), Windows 11</tspan></tspan>
+<tspan x="445" y="87.0"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ......................... </tspan><tspan class="value">3 years, 4 months, 9 days</tspan></tspan>
+<tspan x="445" y="108.5"><tspan class="dots">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> ........................................... </tspan><tspan class="value">Freelance</tspan></tspan>
+<tspan x="445" y="130.0"><tspan class="dots">. </tspan><tspan class="key">Location</tspan>:<tspan class="dots"> ............................ </tspan><tspan class="value">Surakarta, Indonesia</tspan></tspan>
+<tspan x="445" y="151.5"><tspan class="dots">. </tspan><tspan class="key">Role</tspan>:<tspan class="dots"> ............................ </tspan><tspan class="value">Junior Backend Developer</tspan></tspan>
+<tspan x="445" y="173.0"> </tspan>
+<tspan x="445" y="194.5"><tspan class="dots">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">PHP, Go, JavaScript, TypeScript</tspan></tspan>
+<tspan x="445" y="216.0"><tspan class="dots">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Mobile</tspan>:<tspan class="dots"> .......................... </tspan><tspan class="value">Dart (Flutter)</tspan></tspan>
+<tspan x="445" y="237.5"><tspan class="dots">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Embedded</tspan>:<tspan class="dots"> ....................... </tspan><tspan class="value">C/C++ (Arduino)</tspan></tspan>
+<tspan x="445" y="259.0"><tspan class="dots">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="dots"> ....................... </tspan><tspan class="value">Indonesian, English</tspan></tspan>
+<tspan x="445" y="280.5"> </tspan>
+<tspan x="445" y="302.0"><tspan class="dots">. </tspan><tspan class="key">Frameworks</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">Laravel, Vue, Next.js, Flutter</tspan></tspan>
+<tspan x="445" y="323.5"><tspan class="dots">. </tspan><tspan class="key">Interests</tspan>:<tspan class="dots"> ........... </tspan><tspan class="value">System Architecture, IoT, Automation</tspan></tspan>
+<tspan x="445" y="345.0"> </tspan>
+<tspan x="445" y="366.5">- Contact <tspan class="dots">--------------------------------------------------</tspan></tspan>
+<tspan x="445" y="388.0"><tspan class="dots">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="dots"> ......................................... </tspan><tspan class="value">Ronaltama</tspan></tspan>
+<tspan x="445" y="409.5"><tspan class="dots">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="dots"> ....................................... </tspan><tspan class="value">ronaltama</tspan></tspan>
+<tspan x="445" y="431.0"><tspan class="dots">. </tspan><tspan class="key">Instagram</tspan>:<tspan class="dots"> ...................................... </tspan><tspan class="value">ronaltama</tspan></tspan>
+<tspan x="445" y="452.5"><tspan class="dots">. </tspan><tspan class="key">Website</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">ronaltama.my.id</tspan></tspan>
+<tspan x="445" y="474.0"> </tspan>
+<tspan x="445" y="495.5">- GitHub Stats <tspan class="dots">---------------------------------------------</tspan></tspan>
+<tspan x="445" y="517.0"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dots"> ................. </tspan><tspan class="value">37</tspan> | <tspan class="dots">. </tspan><tspan class="key">Stars</tspan>:<tspan class="dots"> .................. </tspan><tspan class="value">1</tspan></tspan>
+<tspan x="445" y="538.5"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dots"> .............. </tspan><tspan class="value">403</tspan> | <tspan class="dots">. </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">48</tspan></tspan>
+</text>
+</svg>
