@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3498DB&center=true&vCenter=true&width=600&lines=Junior+Backend+Developer;Laravel+%26+Golang;Passionate+in+System+Architecture)](https://github.com/Ronaltama)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3498DB&center=true&vCenter=true&width=600&lines=Software+Engineer;From+Backend+to+Hardware;Code+that+Solves+Real+Problems)](https://github.com/Ronaltama)
 
 > *"Apa yang sudah Tuhan jauhkan, jangan pernah ditanyakan"*
 
@@ -22,7 +22,7 @@
 ```javascript
 const edwin = {
   name: "Edwin Ronaltama Mabrur",
-  role: "Junior Backend Developer",
+  role: "Software Engineer",
   location: "Surakarta, Indonesia",
   work: "Freelance",
 
@@ -40,10 +40,10 @@ const edwin = {
 
 ### What I Do
 
-- Build backend services and REST APIs with Laravel and Golang
-- Ship web apps with Vue and Next.js, mobile apps with Flutter
-- Tinker with IoT and embedded systems on Arduino
-- Care about clean system architecture that scales
+- Design and build reliable APIs and server-side systems
+- Turn ideas into working products across web and mobile
+- Connect software with the physical world through IoT
+- Keep code simple, readable and easy to maintain
 
 ---
 

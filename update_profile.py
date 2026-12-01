@@ -17,7 +17,7 @@ INFO = [
     ("Uptime", None),  # filled from account creation date
     ("Host", "Freelance"),
     ("Location", "Surakarta, Indonesia"),
-    ("Role", "Junior Backend Developer"),
+    ("Role", "Software Engineer"),
     None,
     ("Languages.Programming", "PHP, Go, JavaScript, TypeScript"),
     ("Languages.Mobile", "Dart (Flutter)"),
